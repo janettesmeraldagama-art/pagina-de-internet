@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.padre{
+ 
+    width: 100vw;
+    height: 70vh;
+    background-color: rgb(255, 255, 255);
+}
+.hijo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 15vh;
+    background-color: rgb(255, 255, 255);
+}
+p {
+    font-size: 68px;
+}
+.hijo1{
+    margin: 25px;
+    align-items: center;
+    justify-content: center;
+    width: 80vw;
+    height: 9vh;
+    background-color: rgb(255, 255, 255);
+}
+.hijo2{
+    margin: 25px;
+    width: 100vw;
+    height: 70vh;
+    background-color: brown;
+}
+.bebe{
+    display: flex;
+    height: 30vh;
+    width: 100vw;
+    background-color: rgb(255, 255, 255);
+}
+.bebe1{
+    margin: 50px;
+    height: 50vh;
+    width: 50vw;
+    background-color: rgb(255, 255, 255);
+}
+.bebe2{
+    margin: 60px;
+    height: 50vh;
+    width: 65vw;
+    background-color: brown
+}
+.bebesito{
+    height: 8vh;
+    width: 50vw;
+    background-color: rgb(255, 255, 255);
+}
+.bebesito2{
+    height: 25vh;
+    width: 50vw;
+    background-color: rgb(255, 255, 255);
+}
+.padre1{
+    height: 70vh;
+    width: 100vw;
+    background-color: rgb(255, 255, 255);
+}
+.hijo3{
+    height: 10vh;
+    width: 60vw;
+    background-color: rgb(253, 253, 253);
+}
+.hijo4{
+    display: flex;
+    height: 60vh;
+    width: 100vw;
+    background-color: rgb(255, 255, 255);
+}
+.hijito1{
+    height: 30vh;
+    width: 60vw;
+    background-color: rgb(255, 255, 255);
+}
+.hijito2{
+    height: 30vh;
+    width: 58vw;
+    background-color: rgb(255, 255, 255);
+}
+.padre2{
+    margin: 20px;
+    height: 40vh;
+    width: 100vw;
+    background-color: rgb(19, 117, 117);
+}
+.hijito3{
+     height: 10vh;
+    width: 100vw;
+    background-color: rgb(218, 163, 146);
+}
+.hijito4{
+    display: flex;
+    height: 30vh;
+    width: 100vw;
+    background-color: rgb(255, 255, 255);
+}
+.bebe4{
+    height: 30vh;
+    width: 50vw;
+    background-color: rgb(255, 255, 255);
+}
+.bebe3{
+    height: 30vh;
+    width: 50vw;
+    background-color: rgb(255, 255, 255);
+}
+h1{
+    font-size: 60PX;
+}
+h2{
+    font-size: 30PX;
+}
+h3{
+    font-size: 10PX;
+}
+h4{
+    font-size: 10PX;
+}
+h5{
+    font-size: 10px;
+    background-color: rgb(255, 255, 255);
+
+}
+h6{
+    font-size: 30px;
+    background-color: burlywood;
+}
+
+
